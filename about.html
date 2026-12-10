@@ -1,58 +1,159 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-AU">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About Us | KangaCafe</title>
+  <meta name="description" content="Learn about Kanga Life Café, a Melbourne cafe built on locally roasted coffee, fresh Victorian produce and a warm welcome for everyone.">
+  <title>About Us | Kanga Life Café</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Header and home link -->
-  <header>
-    <a class="logo" href="index.html">
-      <img src="images/kanga-cafe-logo.webp" alt="KangaLife Café kangaroo logo">
-      <span>KangaCafe</span>
-    </a>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Site header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <img src="images/kanga-cafe-logo.png" alt="Kanga Life Café logo">
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html" class="active" aria-current="page">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
-  <!-- Main navigation -->
-  <nav aria-label="Main navigation">
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="menu.html">Menu</a></li>
-      <li><a href="about.html" class="active" aria-current="page">About Us</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-  </nav>
-  <!-- Page content -->
-  <main>
-    <section>
-      <h1>About us</h1>
-      <p>KangaCafe opened in 2020 with a simple goal: to bring people together over good coffee and fresh food in Broadmeadows.</p>
+
+  <main id="main">
+    <!-- Page introduction -->
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Our story</p>
+        <h1>About us</h1>
+        <p class="page-hero-text">A neighbourhood cafe built on good coffee, honest food and a genuine love of bringing people together.</p>
+      </div>
     </section>
-    <section>
-      <h2>Meet our team</h2>
-      <div class="cards">
-        <article class="item">
-          <img src="images/jake.svg" alt="Illustration of Jake">
-          <h3>Jake – Head Barista</h3>
-          <p>Jake prepares coffee and welcomes customers.</p>
-        </article>
-        <article class="item">
-          <img src="images/mia.svg" alt="Illustration of Mia">
-          <h3>Mia – Café Manager</h3>
-          <p>Mia looks after daily operations and customer service.</p>
-        </article>
-        <article class="item">
-          <img src="images/sofia.svg" alt="Illustration of Sofia">
-          <h3>Sofia – Chef</h3>
-          <p>Sofia prepares fresh meals for our guests.</p>
-        </article>
+
+    <!-- Our story -->
+    <section class="section">
+      <div class="container split">
+        <div class="split-image">
+          <img src="images/latte-coffee.png" alt="Latte with fern latte art in a white cup and saucer">
+        </div>
+        <div class="split-text">
+          <h2>From a small counter to a local favourite</h2>
+          <p>Kanga Life Café began in 2018 with a second-hand espresso machine, a handful of family recipes and a belief that a great cafe should feel like an extension of your living room.</p>
+          <p>Today we serve hundreds of locals every week, but the idea has not changed. We still roast in small batches, bake in-house and greet most customers by name.</p>
+          <p>Our team is small, close-knit and proud of what we put on the plate.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our values -->
+    <section class="section section-tint">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Our values</p>
+          <h2>What we stand for</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature">
+            <h3>Quality first</h3>
+            <p>We taste every batch, bake every morning and refuse to serve anything we would not happily eat ourselves.</p>
+          </article>
+          <article class="feature">
+            <h3>Local always</h3>
+            <p>Our coffee is roasted in Melbourne and our produce comes from Victorian growers and makers wherever possible.</p>
+          </article>
+          <article class="feature">
+            <h3>Everyone welcome</h3>
+            <p>Families, remote workers, dogs and first-time visitors all get the same warm welcome when they walk through the door.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Meet the team -->
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">The people</p>
+          <h2>Meet the team</h2>
+          <p>The friendly faces behind the counter, here to make your visit a good one.</p>
+        </div>
+        <div class="team-grid">
+          <article class="team-card">
+            <img class="team-avatar" src="images/jake.svg" alt="Illustrated portrait of Jake, head barista">
+            <h3>Jake</h3>
+            <p class="team-role">Head barista</p>
+            <p>Jake has been pulling shots at Kanga Life since day one and knows most regulars by name.</p>
+          </article>
+          <article class="team-card">
+            <img class="team-avatar" src="images/mia.svg" alt="Illustrated portrait of Mia, cafe manager">
+            <h3>Mia</h3>
+            <p class="team-role">Cafe manager</p>
+            <p>Mia keeps the floor running smoothly and makes sure every visitor feels at home.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to action -->
+    <section class="section section-dark">
+      <div class="container menu-note">
+        <h2>Come and visit</h2>
+        <p>We would love to see you. Drop in for a coffee or get in touch to book a table.</p>
+        <a class="btn btn-primary" href="contact.html">Get in touch</a>
       </div>
     </section>
   </main>
-  <!-- Footer -->
-  <footer>
-    <p>&copy; 2026 KangaCafe</p>
+
+  <!-- Site footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="footer-logo" href="index.html">
+          <img src="images/kanga-cafe-logo.png" alt="Kanga Life Café logo">
+        </a>
+        <p>Specialty coffee and fresh food in the heart of Melbourne.</p>
+      </div>
+      <div>
+        <h2 class="footer-heading">Explore</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-heading">Opening hours</h2>
+        <ul class="footer-list">
+          <li>Monday to Friday: 7am to 4pm</li>
+          <li>Saturday and Sunday: 8am to 3pm</li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-heading">Visit us</h2>
+        <address>
+          12 Kangaroo Lane<br>
+          Melbourne VIC 3000<br>
+          <a href="tel:+61390001234">(03) 9000 1234</a><br>
+          <a href="mailto:hello@kangalifecafe.com.au">hello@kangalifecafe.com.au</a>
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Kanga Life Café. All rights reserved.</p>
+      </div>
+    </div>
   </footer>
 </body>
 </html>
