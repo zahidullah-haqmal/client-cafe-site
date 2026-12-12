@@ -1,58 +1,166 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-AU">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about KangaCafe, a locally owned Bendigo cafe opened in 2019 by two friends, serving fresh food, quality coffee and a warm welcome.">
   <title>About Us | KangaCafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Header and home link -->
-  <header>
-    <a class="logo" href="index.html">
-      <img src="images/kanga-cafe-logo.webp" alt="KangaLife Café kangaroo logo">
-      <span>KangaCafe</span>
-    </a>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Site header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <img src="images/kanga-cafe-logo.png" alt="KangaCafe logo">
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html" class="active" aria-current="page">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
-  <!-- Main navigation -->
-  <nav aria-label="Main navigation">
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="menu.html">Menu</a></li>
-      <li><a href="about.html" class="active" aria-current="page">About Us</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-  </nav>
-  <!-- Page content -->
-  <main>
-    <section>
-      <h1>About us</h1>
-      <p>KangaCafe opened in 2020 with a simple goal: to bring people together over good coffee and fresh food in Broadmeadows.</p>
+
+  <main id="main">
+    <!-- Page introduction -->
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Our story</p>
+        <h1>About us</h1>
+        <p class="page-hero-text">A community-focused cafe in the heart of Bendigo, opened in 2019 by two friends.</p>
+      </div>
     </section>
-    <section>
-      <h2>Meet our team</h2>
-      <div class="cards">
-        <article class="item">
-          <img src="images/jake.svg" alt="Illustration of Jake">
-          <h3>Jake – Head Barista</h3>
-          <p>Jake prepares coffee and welcomes customers.</p>
-        </article>
-        <article class="item">
-          <img src="images/mia.svg" alt="Illustration of Mia">
-          <h3>Mia – Café Manager</h3>
-          <p>Mia looks after daily operations and customer service.</p>
-        </article>
-        <article class="item">
-          <img src="images/sofia.svg" alt="Illustration of Sofia">
-          <h3>Sofia – Chef</h3>
-          <p>Sofia prepares fresh meals for our guests.</p>
-        </article>
+
+    <!-- Our story -->
+    <section class="section">
+      <div class="container split">
+        <div class="split-image">
+          <img src="images/latte-coffee.png" alt="Latte with fern latte art in a white cup and saucer">
+        </div>
+        <div class="split-text">
+          <h2>From two friends to a local favourite</h2>
+          <p>KangaCafe opened in 2019 and was established by two friends who wanted to create a community-focused cafe that serves affordable meals and great coffee using locally sourced ingredients where possible.</p>
+          <p>Since opening, KangaCafe has become a popular meeting spot for local residents and visitors. The cafe focuses on friendly customer service, fresh ingredients, and creating a comfortable place where people can relax, catch up with friends, or enjoy a quick meal.</p>
+          <p>Our team is small, close-knit and proud of what we put on the plate.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our values -->
+    <section class="section section-tint">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Our values</p>
+          <h2>What we stand for</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature">
+            <h3>Fresh ingredients</h3>
+            <p>We make our food fresh and source local ingredients where possible, so every meal tastes the way it should.</p>
+          </article>
+          <article class="feature">
+            <h3>Friendly service</h3>
+            <p>Friendly customer service is at the heart of KangaCafe. Our team wants every visit to feel easy and welcoming.</p>
+          </article>
+          <article class="feature">
+            <h3>A community space</h3>
+            <p>Students, workers, families and visitors are all welcome to relax, catch up or enjoy a quick meal.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Meet the team -->
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">The people</p>
+          <h2>Meet the team</h2>
+          <p>The people who make KangaCafe a welcoming place to visit.</p>
+        </div>
+        <div class="team-grid">
+          <article class="team-card">
+            <div class="team-avatar team-initials" aria-hidden="true">SN</div>
+            <h3>Sofia Nguyen</h3>
+            <p class="team-role">Cafe manager</p>
+            <p>Sofia oversees daily operations and has over 10 years of experience in hospitality.</p>
+          </article>
+          <article class="team-card">
+            <img class="team-avatar" src="images/jake.svg" alt="Illustrated portrait of Jake Wilson, head barista">
+            <h3>Jake Wilson</h3>
+            <p class="team-role">Head barista</p>
+            <p>Jake specialises in coffee preparation and customer service.</p>
+          </article>
+          <article class="team-card">
+            <img class="team-avatar" src="images/mia.svg" alt="Illustrated portrait of Mia Patel, kitchen supervisor">
+            <h3>Mia Patel</h3>
+            <p class="team-role">Kitchen supervisor</p>
+            <p>Mia manages food preparation and menu quality.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to action -->
+    <section class="section section-dark">
+      <div class="container menu-note">
+        <h2>Come and visit</h2>
+        <p>We would love to see you. Drop in for a coffee or get in touch to book a table.</p>
+        <a class="btn btn-primary" href="contact.html">Get in touch</a>
       </div>
     </section>
   </main>
-  <!-- Footer -->
-  <footer>
-    <p>&copy; 2026 KangaCafe</p>
+
+  <!-- Site footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="footer-logo" href="index.html">
+          <img src="images/kanga-cafe-logo.png" alt="KangaCafe logo">
+        </a>
+        <p>Freshly made food and quality coffee in the heart of Bendigo.</p>
+      </div>
+      <div>
+        <h2 class="footer-heading">Explore</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-heading">Opening hours</h2>
+        <ul class="footer-list">
+          <li>Monday to Friday: 7am to 4pm</li>
+          <li>Saturday: 8am to 3pm</li>
+          <li>Sunday: 8am to 2pm</li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-heading">Visit us</h2>
+        <address>
+          123 High Street<br>
+          Bendigo VIC 3550<br>
+          <a href="tel:+61354321234">(03) 5432 1234</a><br>
+          <a href="mailto:hello@kangacafe.com.au">hello@kangacafe.com.au</a>
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 KangaCafe. All rights reserved.</p>
+      </div>
+    </div>
   </footer>
 </body>
 </html>

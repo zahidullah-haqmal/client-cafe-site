@@ -1,53 +1,202 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-AU">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="KangaCafe is a locally owned cafe at 123 High Street, Bendigo, serving freshly made food, quality coffee and a welcoming space for everyone.">
   <title>Home | KangaCafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Header and home link -->
-  <header>
-    <a class="logo" href="index.html">
-      <img src="images/kanga-cafe-logo.webp" alt="KangaLife Café kangaroo logo">
-      <span>KangaCafe</span>
-    </a>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Site header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <img src="images/kanga-cafe-logo.png" alt="KangaCafe logo">
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
-  <!-- Main navigation -->
-  <nav aria-label="Main navigation">
-    <ul>
-      <li><a href="index.html" class="active" aria-current="page">Home</a></li>
-      <li><a href="menu.html">Menu</a></li>
-      <li><a href="about.html">About Us</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-  </nav>
-  <!-- Page content -->
-  <main>
-    <section>
-      <h1>Welcome to KangaCafe</h1>
-      <p>Enjoy fresh food, coffee and a friendly atmosphere at our local café.</p>
-      <p>Find us in Broadmeadows, VIC 3047.</p>
-      <a class="button" href="menu.html">View our menu</a>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Bendigo &middot; Established 2019</p>
+          <h1>Good coffee, great food, made with love.</h1>
+          <p class="hero-text">KangaCafe is your local spot for freshly made food and quality coffee, served in a welcoming space in the heart of Bendigo.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="menu.html">View the menu</a>
+            <a class="btn btn-outline" href="contact.html">Find us</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="images/egg-croissant.png" alt="Golden croissant filled with scrambled egg, cheese and baby spinach">
+        </div>
+      </div>
     </section>
-    <section>
-      <h2>Opening hours</h2>
-      <table>
-        <caption>Weekly opening hours</caption>
-        <thead>
-          <tr><th scope="col">Days</th><th scope="col">Hours</th></tr>
-        </thead>
-        <tbody>
-          <tr><th scope="row">Monday to Friday</th><td>7:00 am – 4:00 pm</td></tr>
-          <tr><th scope="row">Saturday and Sunday</th><td>8:00 am – 3:00 pm</td></tr>
-        </tbody>
-      </table>
+
+    <!-- Cafe favourites -->
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Fresh from the kitchen</p>
+          <h2>Cafe favourites</h2>
+          <p>A few of the dishes our regulars keep coming back for.</p>
+        </div>
+        <div class="card-grid">
+          <article class="card">
+            <img src="images/egg-croissant.png" alt="Golden croissant filled with scrambled egg, cheese and baby spinach">
+            <div class="card-body">
+              <span class="tag">Breakfast</span>
+              <h3>Egg croissant</h3>
+              <p>Buttery croissant filled with scrambled egg, melted cheese and baby spinach.</p>
+              <p class="price">$9.50</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="images/blueberry-muffin.png" alt="Blueberry muffin on a speckled ceramic plate">
+            <div class="card-body">
+              <span class="tag">Sweets</span>
+              <h3>Blueberry muffin</h3>
+              <p>Freshly baked muffin filled with blueberries.</p>
+              <p class="price">$4.20</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="images/latte-coffee.png" alt="Latte with fern latte art in a white cup and saucer">
+            <div class="card-body">
+              <span class="tag">Coffee</span>
+              <h3>Latte</h3>
+              <p>Smooth espresso with steamed milk and a light layer of foam.</p>
+              <p class="price">$4.80</p>
+            </div>
+          </article>
+        </div>
+        <div class="section-action">
+          <a class="btn btn-dark" href="menu.html">See the full menu</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our story -->
+    <section class="section section-tint">
+      <div class="container split">
+        <div class="split-text">
+          <p class="eyebrow">Our story</p>
+          <h2>A local cafe with heart</h2>
+          <p>We opened KangaCafe in 2019 with a simple idea: serve freshly made food and quality coffee in a space where everyone feels at home.</p>
+          <p>Founded by two friends, we are community focused, sourcing local ingredients where possible and making everything fresh each morning.</p>
+          <a class="text-link" href="about.html">Read our story</a>
+        </div>
+        <div class="split-image">
+          <img src="images/garden-salad.png" alt="Fresh garden salad with mixed leaves, cherry tomatoes, cucumber, red onion, feta and walnuts">
+        </div>
+      </div>
+    </section>
+
+    <!-- Why KangaCafe -->
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Why KangaCafe</p>
+          <h2>Made with care, every day</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature">
+            <h3>Quality coffee</h3>
+            <p>Our coffee is made with care by baristas who know their craft, using locally sourced beans where possible.</p>
+          </article>
+          <article class="feature">
+            <h3>Fresh, local ingredients</h3>
+            <p>Our kitchen builds the menu around fresh produce, sourcing from local growers and makers where possible.</p>
+          </article>
+          <article class="feature">
+            <h3>A welcoming space</h3>
+            <p>Students, workers, families and visitors are all welcome. Come for the coffee and stay for the conversation.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit -->
+    <section class="section section-dark">
+      <div class="container split">
+        <div class="split-text">
+          <p class="eyebrow">Visit us</p>
+          <h2>Come say hello</h2>
+          <p>Find us on High Street in the heart of Bendigo. Walk-ins are always welcome.</p>
+          <address class="address-block">
+            123 High Street<br>
+            Bendigo VIC 3550
+          </address>
+          <p class="hours"><strong>Monday to Friday:</strong> 7am to 4pm<br><strong>Saturday:</strong> 8am to 3pm<br><strong>Sunday:</strong> 8am to 2pm</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&amp;query=123+High+Street+Bendigo+VIC+3550" target="_blank" rel="noopener">Get directions</a>
+            <a class="btn btn-outline" href="tel:+61354321234">Call (03) 5432 1234</a>
+          </div>
+        </div>
+        <div class="split-image">
+          <img src="images/iced-coffee.png" alt="Iced coffee in a tall glass with ice and a black straw">
+        </div>
+      </div>
     </section>
   </main>
-  <!-- Footer -->
-  <footer>
-    <p>&copy; 2026 KangaCafe</p>
+
+  <!-- Site footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="footer-logo" href="index.html">
+          <img src="images/kanga-cafe-logo.png" alt="KangaCafe logo">
+        </a>
+        <p>Freshly made food and quality coffee in the heart of Bendigo.</p>
+      </div>
+      <div>
+        <h2 class="footer-heading">Explore</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-heading">Opening hours</h2>
+        <ul class="footer-list">
+          <li>Monday to Friday: 7am to 4pm</li>
+          <li>Saturday: 8am to 3pm</li>
+          <li>Sunday: 8am to 2pm</li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-heading">Visit us</h2>
+        <address>
+          123 High Street<br>
+          Bendigo VIC 3550<br>
+          <a href="tel:+61354321234">(03) 5432 1234</a><br>
+          <a href="mailto:hello@kangacafe.com.au">hello@kangacafe.com.au</a>
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 KangaCafe. All rights reserved.</p>
+      </div>
+    </div>
   </footer>
 </body>
 </html>

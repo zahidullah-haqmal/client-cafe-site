@@ -1,73 +1,163 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-AU">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="View the KangaCafe menu in Bendigo, including breakfast, lunch, coffee and house-baked sweets with prices.">
   <title>Menu | KangaCafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Header and home link -->
-  <header>
-    <a class="logo" href="index.html">
-      <img src="images/kanga-cafe-logo.webp" alt="KangaLife Café kangaroo logo">
-      <span>KangaCafe</span>
-    </a>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Site header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <img src="images/kanga-cafe-logo.png" alt="KangaCafe logo">
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html" class="active" aria-current="page">Menu</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
-  <!-- Main navigation -->
-  <nav aria-label="Main navigation">
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="menu.html" class="active" aria-current="page">Menu</a></li>
-      <li><a href="about.html">About Us</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-  </nav>
-  <!-- Page content -->
-  <main>
-    <h1>Our menu</h1>
-    <section class="cards" aria-label="Food and drinks">
-      <article class="item">
-        <img src="images/blueberry-muffin.webp" alt="Blueberry muffin">
-        <h2>Blueberry muffin</h2>
-        <p>Golden muffin with blueberries.</p>
-        <p class="price">$4.50</p>
-      </article>
-      <article class="item">
-        <img src="images/chocolate-cake-slice.webp" alt="Chocolate cake">
-        <h2>Chocolate cake</h2>
-        <p>Rich layered chocolate cake.</p>
-        <p class="price">$6.50</p>
-      </article>
-      <article class="item">
-        <img src="images/egg-croissant.webp" alt="Egg croissant">
-        <h2>Egg croissant</h2>
-        <p>Buttery croissant with scrambled eggs, cheese and greens.</p>
-        <p class="price">$8.50</p>
-      </article>
-      <article class="item">
-        <img src="images/garden-salad.webp" alt="Garden salad">
-        <h2>Garden salad</h2>
-        <p>Fresh greens, cucumber, tomatoes and feta.</p>
-        <p class="price">$12.50</p>
-      </article>
-      <article class="item">
-        <img src="images/iced-coffee.webp" alt="Iced coffee">
-        <h2>Iced coffee</h2>
-        <p>Chilled coffee served with milk and ice.</p>
-        <p class="price">$6.00</p>
-      </article>
-      <article class="item">
-        <img src="images/latte-coffee.webp" alt="Latte">
-        <h2>Latte</h2>
-        <p>Espresso with steamed milk.</p>
-        <p class="price">$4.50</p>
-      </article>
+
+  <main id="main">
+    <!-- Page introduction -->
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Food and drink</p>
+        <h1>Our menu</h1>
+        <p class="page-hero-text">Freshly made food and quality coffee, served in the heart of Bendigo. Everything is made to order.</p>
+      </div>
+    </section>
+
+    <!-- Menu items -->
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Made fresh daily</p>
+          <h2>What is on today</h2>
+          <p>Our full menu, from breakfast through to something sweet with your coffee.</p>
+        </div>
+        <div class="card-grid">
+          <article class="card">
+            <img src="images/egg-croissant.png" alt="Golden croissant filled with scrambled egg, cheese and baby spinach">
+            <div class="card-body">
+              <span class="tag">Breakfast</span>
+              <h3>Egg croissant</h3>
+              <p>Buttery croissant filled with scrambled egg, melted cheese and baby spinach.</p>
+              <p class="price">$9.50</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="images/garden-salad.png" alt="Fresh garden salad with mixed leaves, cherry tomatoes, cucumber, red onion, feta and walnuts">
+            <div class="card-body">
+              <span class="tag">Lunch</span>
+              <h3>Garden salad</h3>
+              <p>Mixed leaves, cherry tomatoes, cucumber, red onion, feta and walnuts.</p>
+              <p class="price">$12.50</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="images/latte-coffee.png" alt="Latte with fern latte art in a white cup and saucer">
+            <div class="card-body">
+              <span class="tag">Coffee</span>
+              <h3>Latte</h3>
+              <p>Smooth espresso with steamed milk and a light layer of foam.</p>
+              <p class="price">$4.80</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="images/iced-coffee.png" alt="Iced coffee in a tall glass with ice and a black straw">
+            <div class="card-body">
+              <span class="tag">Coffee</span>
+              <h3>Iced coffee</h3>
+              <p>Chilled espresso with cold milk, served over ice.</p>
+              <p class="price">$6.50</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="images/blueberry-muffin.png" alt="Blueberry muffin on a speckled ceramic plate">
+            <div class="card-body">
+              <span class="tag">Sweets</span>
+              <h3>Blueberry muffin</h3>
+              <p>Freshly baked muffin filled with blueberries.</p>
+              <p class="price">$4.20</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="images/chocolate-cake-slice.png" alt="Slice of layered chocolate cake with chocolate curls">
+            <div class="card-body">
+              <span class="tag">Sweets</span>
+              <h3>Chocolate cake slice</h3>
+              <p>Rich layered chocolate cake with chocolate ganache.</p>
+              <p class="price">$6.00</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dietary note -->
+    <section class="section section-dark">
+      <div class="container menu-note">
+        <h2>Dietary requirements</h2>
+        <p>Please let our team know about any allergies or dietary requirements before ordering.</p>
+        <a class="btn btn-primary" href="contact.html">Book a table</a>
+      </div>
     </section>
   </main>
-  <!-- Footer -->
-  <footer>
-    <p>&copy; 2026 KangaCafe</p>
+
+  <!-- Site footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="footer-logo" href="index.html">
+          <img src="images/kanga-cafe-logo.png" alt="KangaCafe logo">
+        </a>
+        <p>Freshly made food and quality coffee in the heart of Bendigo.</p>
+      </div>
+      <div>
+        <h2 class="footer-heading">Explore</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-heading">Opening hours</h2>
+        <ul class="footer-list">
+          <li>Monday to Friday: 7am to 4pm</li>
+          <li>Saturday: 8am to 3pm</li>
+          <li>Sunday: 8am to 2pm</li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-heading">Visit us</h2>
+        <address>
+          123 High Street<br>
+          Bendigo VIC 3550<br>
+          <a href="tel:+61354321234">(03) 5432 1234</a><br>
+          <a href="mailto:hello@kangacafe.com.au">hello@kangacafe.com.au</a>
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 KangaCafe. All rights reserved.</p>
+      </div>
+    </div>
   </footer>
 </body>
 </html>
